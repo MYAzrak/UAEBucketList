@@ -1,0 +1,187 @@
+{
+    "Abu Dhabi": {
+        "Abu Dhabi City": {
+            "Culture & Museums": [
+                "Louvre Abu Dhabi",
+                "Sheikh Zayed Grand Mosque",
+                "Qasr Al Watan",
+                "Cultural Foundation",
+                "TeamLab Phenomena"
+            ],
+            "Nature & Wildlife": [
+                "Mangrove National Park",
+                "Jubail Mangrove Park",
+                "Al Wathba Fossil Dunes",
+                "Al Wathba Salt Lake",
+                "National Aquarium"
+            ],
+            "Leisure": ["Emirates Park Zoo"]
+        },
+        "Al Ain": {
+            "Nature & Parks": [
+                "Jebel Hafeet",
+                "Green Mubazzarah Hot Springs",
+                "Al Ain Oasis"
+            ],
+            "Culture & Heritage": ["Al Ain Zoo", "Qasr Al Muwaiji"]
+        },
+        "Liwa & Al Dhafra": {
+            "Desert & Adventure": [
+                "Moreeb Dune (Tal Moreeb)",
+                "Liwa Oasis",
+                "Al Dhafra Region"
+            ]
+        }
+    },
+    "Dubai": {
+        "Old Dubai & Deira": {
+            "Historical & Heritage": [
+                "Al Fahidi Historical Neighbourhood",
+                "Al Fahidi Fort",
+                "Dubai Creek",
+                "Gold Souk",
+                "Spice Souk",
+                "1-AED Abra Boat Ride"
+            ],
+            "Wildlife": ["Ras Al Khor Wildlife Sanctuary (Flamingos)"]
+        },
+        "Central Dubai": {
+            "Parks & Leisure": [
+                "Zabeel Park",
+                "Green Planet",
+                "Dubai Safari Park",
+                "Dubai Miracle Garden",
+                "Love Lake"
+            ],
+            "Culture & Arts": ["Alserkal Avenue", "Dubai Creek Harbour"]
+        },
+        "Al Qudra": {
+            "Desert & Nature": ["Al Qudra Lakes"]
+        },
+        "Hatta": {
+            "Nature & Scenery": [
+                "Hatta Dam",
+                "Hatta Rock Pools",
+                "Hatta Hill Park",
+                "Hatta Honey Bee Garden"
+            ],
+            "Adventure & Heritage": ["Hatta Heritage Village"]
+        },
+        "Madha & Nahwa": {
+            "Heritage & Exploration": ["Nahwa Village"]
+        },
+        "Al Madam": {
+            "Desert & Ghost Sites": ["Al Madam Ghost Village"]
+        }
+    },
+    "Sharjah": {
+        "Sharjah City": {
+            "Culture & Museums": [
+                "Sharjah Museum of Islamic Civilization",
+                "Sharjah Classic Cars Museum",
+                "Arabia's Wildlife Centre",
+                "House of Wisdom"
+            ],
+            "Parks & Islands": ["Al Noor Island", "Kalba Corniche Park"],
+            "Wetlands & Nature": ["Wasit Wetland Centre", "Al Hefaiyah Lake"]
+        },
+        "Mleiha": {
+            "Archaeology & Heritage": [
+                "Mleiha Archaeological Centre",
+                "Fossil Rock",
+                "Cave Explorations"
+            ]
+        },
+        "Al Dhaid": {
+            "Nature": ["Al Dhaid Oasis"]
+        },
+        "Kalba": {
+            "Nature & Scenery": [
+                "Kalba Mangrove Reserve",
+                "Kalba Hanging Gardens",
+                "Kalba Corniche Park"
+            ],
+            "Culture": ["Al Hefaiyah Mountain Conservation Centre"]
+        },
+        "Khorfakkan": {
+            "Nature & Scenery": [
+                "Al Rafisah Dam",
+                "Khor Fakkan Waterfall",
+                "Shees Park",
+                "Al Suhub Rest Area"
+            ],
+            "Heritage": ["Najd Al Maqsar Heritage Village"]
+        },
+        "Buhais": {
+            "Geology": ["Buhais Geology Park"]
+        }
+    },
+    "Ras Al Khaimah": {
+        "Jebel Jais Area": {
+            "Adventure & Hiking": [
+                "Jebel Jais",
+                "Jais Sledder",
+                "Wadi Ghalilah – Stairway to Heaven",
+                "Wadi Naqab"
+            ]
+        },
+        "RAK City & Coast": {
+            "Heritage": ["Dhayah Fort", "Al Hamra Village", "Al Rams Village"],
+            "Beach & Marine": ["Suwaidi Pearl Farm"]
+        }
+    },
+    "Fujairah": {
+        "Fujairah City": {
+            "Forts & Heritage": [
+                "Fujairah Fort",
+                "Al Bidya Mosque",
+                "Al Hayl Castle"
+            ],
+            "Adventure": [
+                "Fujairah Adventures Park",
+                "Seven Summits Hiking Trails"
+            ]
+        },
+        "Dibba": {
+            "Coast & Snorkeling": ["Snoopy Island", "Dibba Rock"],
+            "Mountains & Trails": [
+                "Dibba Mountain Trails",
+                "Spectrum Hike / Rainbow Mountains",
+                "Ghar Khail Mountains"
+            ]
+        },
+        "Wadi Country": {
+            "Wadis & Hiking": [
+                "Wadi Wurayah Waterfalls",
+                "Wadi Maidaq",
+                "Wadi Zikt",
+                "Wadi Abadilah",
+                "Wadi Thayr Trail"
+            ],
+            "Nature Reserve": ["Wadi Wurayah National Park"]
+        },
+        "Masafi": {
+            "Markets & Local": [
+                "Masafi Friday Market",
+                "Hajar Mountain Drives"
+            ],
+            "Wadis": ["Wadi Shawka"]
+        },
+        "Bidiyah": {
+            "Desert & Mountains": ["Bidiyah Desert & Mountains"]
+        }
+    },
+    "Ajman": {
+        "Ajman City": {
+            "Culture & Heritage": ["Ajman Museum"],
+            "Nature Reserve": ["Al Zorah Nature Reserve"],
+            "Corniche & Marina": ["Ajman Corniche"]
+        }
+    },
+    "Umm Al Quwain": {
+        "UAQ City": {
+            "Heritage": ["Umm Al Quwain Fort", "Falaj Al Mualla"],
+            "Beach & Marine": ["Siniyah Island"]
+        }
+    }
+}
