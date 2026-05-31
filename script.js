@@ -186,8 +186,8 @@ const tripData = {
     },
 };
 
-// A robust inline SVG placeholder that works even without an internet connection
-const placeholderImg = `data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22600%22%20height%3D%22400%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23eeeeee%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23666666%22%20text-anchor%3D%22middle%22%20dy%3D%22.3em%22%3EPhoto%20Not%20Found%20on%20Wikipedia%3C/text%3E%3C/svg%3E`;
+// A robust inline SVG placeholder with a transparent background
+const placeholderImg = `data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22600%22%20height%3D%22400%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23666666%22%20text-anchor%3D%22middle%22%20dy%3D%22.3em%22%3EPhoto%20Not%20Found%20on%20Wikipedia%3C/text%3E%3C/svg%3E`;
 
 const contentDiv = document.getElementById("content");
 const breadcrumbDiv = document.getElementById("breadcrumb");
@@ -288,6 +288,14 @@ function showAreas(emirate) {
     }
 }
 
+// Cache for visited locations
+const VISITED_KEY = "uae_bucket_list_visited";
+let visitedLocations = JSON.parse(localStorage.getItem(VISITED_KEY) || "[]");
+
+function saveVisited() {
+    localStorage.setItem(VISITED_KEY, JSON.stringify(visitedLocations));
+}
+
 async function showLocations(emirate, area) {
     breadcrumbDiv.innerHTML = `<button onclick="showEmirates()">UAE</button>`;
     const eBtn = document.createElement("button");
@@ -306,7 +314,39 @@ async function showLocations(emirate, area) {
     for (const category in areas) {
         for (const location of areas[category]) {
             const card = document.createElement("div");
-            card.className = "location-card";
+            card.className = `location-card${visitedLocations.includes(location) ? " visited" : ""}`;
+
+            // Checkbox for "Visited"
+            const visitedContainer = document.createElement("div");
+            visitedContainer.className = "visited-container";
+
+            const checkbox = document.createElement("input");
+            checkbox.type = "checkbox";
+            checkbox.id = `visited-${location}`;
+            checkbox.checked = visitedLocations.includes(location);
+
+            checkbox.onclick = (e) => {
+                e.stopPropagation(); // Don't open Google Maps when clicking checkbox
+                if (checkbox.checked) {
+                    if (!visitedLocations.includes(location))
+                        visitedLocations.push(location);
+                    card.classList.add("visited");
+                } else {
+                    visitedLocations = visitedLocations.filter(
+                        (item) => item !== location,
+                    );
+                    card.classList.remove("visited");
+                }
+                saveVisited();
+            };
+
+            const label = document.createElement("label");
+            label.htmlFor = `visited-${location}`;
+            label.innerText = " Visited";
+            label.onclick = (e) => e.stopPropagation();
+
+            visitedContainer.appendChild(checkbox);
+            visitedContainer.appendChild(label);
 
             const img = document.createElement("img");
             img.src = placeholderImg; // Temporary placeholder while loading
@@ -326,6 +366,7 @@ async function showLocations(emirate, area) {
             card.appendChild(img);
             card.appendChild(h3);
             card.appendChild(p);
+            card.appendChild(visitedContainer); // Add checkbox at the bottom
 
             card.onclick = () => {
                 const query = encodeURIComponent(`${location} ${emirate} UAE`);
