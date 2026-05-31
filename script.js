@@ -1,154 +1,270 @@
 const tripData = {
     "Abu Dhabi": {
         "Abu Dhabi City": {
-            "Culture & Museums": ["Louvre Abu Dhabi", "Sheikh Zayed Grand Mosque", "Qasr Al Watan", "Cultural Foundation", "Weapons Museum", "TeamLab Phenomena"],
-            "Nature & Wildlife": ["Mangrove National Park", "Jubail Mangrove Park", "Al Wathba Fossil Dunes", "Al Wathba Salt Lake", "National Aquarium"],
-            "Leisure": ["Emirates Park Zoo"]
+            "Culture & Museums": [
+                "Louvre Abu Dhabi",
+                "Sheikh Zayed Grand Mosque",
+                "Qasr Al Watan",
+                "Cultural Foundation",
+                "TeamLab Phenomena",
+            ],
+            "Nature & Wildlife": [
+                "Mangrove National Park",
+                "Jubail Mangrove Park",
+                "Al Wathba Fossil Dunes",
+                "Al Wathba Salt Lake",
+                "National Aquarium",
+            ],
+            Leisure: ["Emirates Park Zoo"],
         },
         "Al Ain": {
-            "Nature & Parks": ["Jebel Hafeet", "Green Mubazzarah Hot Springs", "Al Ain Oasis"],
-            "Culture & Heritage": ["Al Ain Zoo", "Qasr Al Muwaiji"]
+            "Nature & Parks": [
+                "Jebel Hafeet",
+                "Green Mubazzarah Hot Springs",
+                "Al Ain Oasis",
+            ],
+            "Culture & Heritage": ["Al Ain Zoo", "Qasr Al Muwaiji"],
         },
         "Liwa & Al Dhafra": {
-            "Desert & Adventure": ["Moreeb Dune (Tal Moreeb)", "Empty Quarter Desert", "Qasr Al Sarab Desert Resort", "Liwa Oasis", "Al Dhafra Region"]
+            "Desert & Adventure": [
+                "Moreeb Dune (Tal Moreeb)",
+                "Liwa Oasis",
+                "Al Dhafra Region",
+            ],
         },
-        "Sir Bani Yas Island": {
-            "Wildlife & Nature": ["Arabian Wildlife Park", "Mangrove Kayaking", "Ancient Monastery Ruins"]
-        },
-        "Ruwais": {
-            "Nature & Leisure": ["Bab Al Nojoum", "Mangrove Kayaking"]
-        }
     },
-    "Dubai": {
+    Dubai: {
         "Old Dubai & Deira": {
-            "Historical & Heritage": ["Al Fahidi Historical Neighbourhood", "Al Fahidi Fort", "Dubai Creek", "Gold Souk", "Spice Souk", "1-AED Abra Boat Ride"],
-            "Wildlife": ["Ras Al Khor Wildlife Sanctuary (Flamingos)"]
+            "Historical & Heritage": [
+                "Al Fahidi Historical Neighbourhood",
+                "Al Fahidi Fort",
+                "Dubai Creek",
+                "Gold Souk",
+                "Spice Souk",
+                "1-AED Abra Boat Ride",
+            ],
+            Wildlife: ["Ras Al Khor Wildlife Sanctuary (Flamingos)"],
         },
         "Central Dubai": {
-            "Parks & Leisure": ["Zabeel Park", "Green Planet", "Dubai Safari Park", "Dubai Miracle Garden", "Love Lake"],
+            "Parks & Leisure": [
+                "Zabeel Park",
+                "Green Planet",
+                "Dubai Safari Park",
+                "Dubai Miracle Garden",
+                "Love Lake",
+            ],
             "Culture & Arts": ["Alserkal Avenue", "Dubai Creek Harbour"],
-            "Marina": ["Jumeirah Islands", "Atlantis Aquarium", "Boat Cruise"]
         },
         "Al Qudra": {
-            "Desert & Nature": ["Al Qudra Lakes", "Desert Camping", "Cycling Track", "Wildlife Spotting"]
+            "Desert & Nature": ["Al Qudra Lakes"],
         },
-        "Hatta": {
-            "Nature & Scenery": ["Hatta Dam", "Hatta Rock Pools", "Hatta Hill Park", "Hatta Honey Bee Garden"],
-            "Adventure & Heritage": ["Hatta Wadi Hub", "Hatta Heritage Village"]
+        Hatta: {
+            "Nature & Scenery": [
+                "Hatta Dam",
+                "Hatta Rock Pools",
+                "Hatta Hill Park",
+                "Hatta Honey Bee Garden",
+            ],
+            "Adventure & Heritage": ["Hatta Heritage Village"],
         },
         "Madha & Nahwa": {
-            "Heritage & Exploration": ["Madha Fort", "Nahwa Village", "Mountain Driving Routes", "Wadis & Hiking Spots"]
+            "Heritage & Exploration": ["Nahwa Village"],
         },
         "Al Madam": {
-            "Desert & Ghost Sites": ["Al Madam Ghost Village", "Desert Dunes", "Stargazing Spots", "Desert Camping"]
-        }
-    },
-    "Sharjah": {
-        "Sharjah City": {
-            "Culture & Museums": ["Sharjah Museum of Islamic Civilization", "Sharjah Classic Cars Museum", "Arabia's Wildlife Centre"],
-            "Parks & Islands": ["Al Noor Island", "Kalba Corniche Park"],
-            "Wetlands & Nature": ["Wasit Wetland Centre", "Al Hefaiyah Lake"]
+            "Desert & Ghost Sites": ["Al Madam Ghost Village"],
         },
-        "Mleiha": {
-            "Archaeology & Heritage": ["Mleiha Archaeological Centre", "Fossil Rock", "Cave Explorations"],
-            "Desert & Stargazing": ["Desert Safari", "Stargazing Camps"]
+    },
+    Sharjah: {
+        "Sharjah City": {
+            "Culture & Museums": [
+                "Sharjah Museum of Islamic Civilization",
+                "Sharjah Classic Cars Museum",
+                "Arabia's Wildlife Centre",
+                "House of Wisdom",
+            ],
+            "Parks & Islands": ["Al Noor Island", "Kalba Corniche Park"],
+            "Wetlands & Nature": ["Wasit Wetland Centre", "Al Hefaiyah Lake"],
+        },
+        Mleiha: {
+            "Archaeology & Heritage": [
+                "Mleiha Archaeological Centre",
+                "Fossil Rock",
+                "Cave Explorations",
+            ],
         },
         "Al Dhaid": {
-            "Nature": ["Al Dhaid Oasis"]
+            Nature: ["Al Dhaid Oasis"],
         },
-        "Kalba": {
-            "Nature & Scenery": ["Kalba Mangrove Reserve", "Kalba Hanging Gardens", "Kalba Corniche Park"],
-            "Culture": ["House of Wisdom Kalba", "Al Hefaiyah Mountain Conservation Centre"]
+        Kalba: {
+            "Nature & Scenery": [
+                "Kalba Mangrove Reserve",
+                "Kalba Hanging Gardens",
+                "Kalba Corniche Park",
+            ],
+            Culture: ["Al Hefaiyah Mountain Conservation Centre"],
         },
-        "Khorfakkan": {
-            "Nature & Scenery": ["Al Rafisah Dam", "Khor Fakkan Waterfall", "Shees Park", "Al Suhub Rest Area"],
-            "Heritage": ["Najd Al Maqsar Heritage Village"]
+        Khorfakkan: {
+            "Nature & Scenery": [
+                "Al Rafisah Dam",
+                "Khor Fakkan Waterfall",
+                "Shees Park",
+                "Al Suhub Rest Area",
+            ],
+            Heritage: ["Najd Al Maqsar Heritage Village"],
         },
-        "Buhais": {
-            "Geology": ["Buhais Geology Park"]
-        }
+        Buhais: {
+            Geology: ["Buhais Geology Park"],
+        },
     },
     "Ras Al Khaimah": {
         "Jebel Jais Area": {
-            "Adventure & Hiking": ["Jebel Jais", "Jais Sledder", "Hiking Trails & Viewing Decks", "Camping Areas", "Wadi Ghalilah – Stairway to Heaven", "Wadi Naqab"]
+            "Adventure & Hiking": [
+                "Jebel Jais",
+                "Jais Sledder",
+                "Wadi Ghalilah – Stairway to Heaven",
+                "Wadi Naqab",
+            ],
         },
         "RAK City & Coast": {
-            "Heritage": ["Dhayah Fort", "Al Hamra Village", "Al Rams Village", "Al Jazirah Al Hamra Ghost Town"],
-            "Beach & Marine": ["Al Marjan Island", "Flamingo Beach", "Suwaidi Pearl Farm"],
-            "Springs & Nature": ["Khatt Springs"]
+            Heritage: ["Dhayah Fort", "Al Hamra Village", "Al Rams Village"],
+            "Beach & Marine": ["Suwaidi Pearl Farm"],
         },
-        "Wadi Shees": {
-            "Wadi & Off-Road": ["Wadi Shees"]
-        }
     },
-    "Fujairah": {
+    Fujairah: {
         "Fujairah City": {
-            "Forts & Heritage": ["Fujairah Fort", "Al Bidya Mosque", "Al Hayl Castle"],
-            "Adventure": ["Fujairah Adventures Park", "Seven Summits Hiking Trails"]
+            "Forts & Heritage": [
+                "Fujairah Fort",
+                "Al Bidya Mosque",
+                "Al Hayl Castle",
+            ],
+            Adventure: [
+                "Fujairah Adventures Park",
+                "Seven Summits Hiking Trails",
+            ],
         },
-        "Dibba": {
-            "Coast & Snorkeling": ["Snoopy Island", "Dibba Rock", "Umbrella Beach"],
-            "Mountains & Trails": ["Dibba Mountain Trails", "Spectrum Hike / Rainbow Mountains", "Ghar Khail Mountains"]
+        Dibba: {
+            "Coast & Snorkeling": ["Snoopy Island", "Dibba Rock"],
+            "Mountains & Trails": [
+                "Dibba Mountain Trails",
+                "Spectrum Hike / Rainbow Mountains",
+                "Ghar Khail Mountains",
+            ],
         },
         "Wadi Country": {
-            "Wadis & Hiking": ["Wadi Wurayah Waterfalls", "Wadi Maidaq", "Wadi Zikt", "Wadi Abadilah", "Wadi Thayr Trail"],
-            "Nature Reserve": ["Wadi Wurayah National Park"]
+            "Wadis & Hiking": [
+                "Wadi Wurayah Waterfalls",
+                "Wadi Maidaq",
+                "Wadi Zikt",
+                "Wadi Abadilah",
+                "Wadi Thayr Trail",
+            ],
+            "Nature Reserve": ["Wadi Wurayah National Park"],
         },
-        "Masafi": {
-            "Markets & Local": ["Masafi Friday Market", "Local Farms", "Hajar Mountain Drives"],
-            "Wadis": ["Wadi Shawka", "Mountain Picnic Areas"]
+        Masafi: {
+            "Markets & Local": [
+                "Masafi Friday Market",
+                "Hajar Mountain Drives",
+            ],
+            Wadis: ["Wadi Shawka"],
         },
-        "Bidiyah": {
-            "Desert & Mountains": ["Bidiyah Desert & Mountains"]
-        }
+        Bidiyah: {
+            "Desert & Mountains": ["Bidiyah Desert & Mountains"],
+        },
     },
-    "Ajman": {
+    Ajman: {
         "Ajman City": {
-            "Culture & Heritage": ["Ajman Museum", "Al Murabba Watchtower"],
+            "Culture & Heritage": ["Ajman Museum"],
             "Nature Reserve": ["Al Zorah Nature Reserve"],
-            "Corniche & Marina": ["Ajman Corniche", "Ajman Marina"]
-        }
+            "Corniche & Marina": ["Ajman Corniche"],
+        },
     },
     "Umm Al Quwain": {
         "UAQ City": {
-            "Heritage": ["Umm Al Quwain Fort", "Falaj Al Mualla"],
-            "Beach & Marine": ["UAQ Mangrove Beach", "UAQ Marine Club", "Siniyah Island"],
-            "Leisure": ["Dreamland Aqua Park"]
-        }
+            Heritage: ["Umm Al Quwain Fort", "Falaj Al Mualla"],
+            "Beach & Marine": ["Siniyah Island"],
+        },
     },
-    "Cross-Emirate": {
-        "Scenic Drives": {
-            "Drives": ["Hajar Mountains Drive"]
+};
+
+// A robust inline SVG placeholder that works even without an internet connection
+const placeholderImg = `data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22600%22%20height%3D%22400%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22%23eeeeee%22/%3E%3Ctext%20x%3D%2250%25%22%20y%3D%2250%25%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23666666%22%20text-anchor%3D%22middle%22%20dy%3D%22.3em%22%3EPhoto%20Not%20Found%20on%20Wikipedia%3C/text%3E%3C/svg%3E`;
+
+const contentDiv = document.getElementById("content");
+const breadcrumbDiv = document.getElementById("breadcrumb");
+
+// Cache to store found image URLs and avoid repeated API calls across reloads
+// Limited to the latest 10 images to save space
+const CACHE_KEY = "uae_bucket_list_images";
+const MAX_CACHE_ITEMS = 10;
+let imageCache = JSON.parse(localStorage.getItem(CACHE_KEY) || "{}");
+
+function saveCache() {
+    // Convert cache object to array to sort and trim
+    let items = Object.entries(imageCache);
+
+    if (items.length > MAX_CACHE_ITEMS) {
+        // Sort by timestamp (newest first) and keep top 10
+        items.sort((a, b) => b[1].timestamp - a[1].timestamp);
+        items = items.slice(0, MAX_CACHE_ITEMS);
+
+        // Rebuild object
+        imageCache = Object.fromEntries(items);
+    }
+
+    localStorage.setItem(CACHE_KEY, JSON.stringify(imageCache));
+}
+
+async function getAutomatedImage(location, emirate) {
+    const cacheKey = `${emirate}-${location}`;
+
+    // Check cache and update timestamp if found
+    if (imageCache[cacheKey]) {
+        imageCache[cacheKey].timestamp = Date.now();
+        saveCache();
+        return imageCache[cacheKey].url;
+    }
+
+    // Array of search attempts
+    const searchQueries = [
+        location,
+        `${location}, ${emirate}`,
+        `${location} UAE`,
+    ];
+
+    // 1. Try Wikipedia API with multiple query variations
+    for (const query of searchQueries) {
+        try {
+            const wikiUrl = `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&prop=pageimages&pithumbsize=600&titles=${encodeURIComponent(query)}`;
+            const response = await fetch(wikiUrl);
+            const data = await response.json();
+            const pages = data.query.pages;
+            const pageId = Object.keys(pages)[0];
+
+            if (pageId !== "-1" && pages[pageId].thumbnail) {
+                const url = pages[pageId].thumbnail.source;
+                // Store with timestamp for LRU cleanup
+                imageCache[cacheKey] = {
+                    url: url,
+                    timestamp: Date.now(),
+                };
+                saveCache();
+                return url;
+            }
+        } catch (e) {
+            continue;
         }
     }
-};
 
-const images = {
-    "Louvre Abu Dhabi": "https://images.unsplash.com/photo-1518684079-3c830dcef090?auto=format&fit=crop&w=1200&q=80",
-    "Sheikh Zayed Grand Mosque": "https://images.unsplash.com/photo-1542668595-fa9394e5b686?auto=format&fit=crop&q=80&w=1200",
-    "Dubai Miracle Garden": "https://images.unsplash.com/photo-1582650625119-3a31f8fa2699?auto=format&fit=crop&w=1200&q=80",
-    "Hatta Dam": "https://images.unsplash.com/photo-1635664374260-969986652190?auto=format&fit=crop&q=80&w=1200",
-    "Sharjah Museum of Islamic Civilization": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Sharjah_Museum_of_Islamic_Civilization_18.jpg",
-    "Al Noor Island": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Al_Noor_Island.png/1200px-Al_Noor_Island.png",
-    "Jebel Jais": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Jebel_Jais_Mountain_Ranges_as_viewed_from_Ras_Al_Khaimah%2C_United_Arab_Emirates.jpg",
-    "Fujairah Fort": "https://upload.wikimedia.org/wikipedia/commons/a/a1/The_Fujairah_Fort.jpg",
-    "Ajman Museum": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Main_Entrance_of_Ajman_Museum_1.jpg/800px-Main_Entrance_of_Ajman_Museum_1.jpg",
-    "Umm Al Quwain Fort": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Umm_al-Quwain_Fort%2C_UAE_05.jpg",
-    "Mleiha Archaeological Centre": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d1/The_Mleiha_Archaeological_Centre%2C_built_around_a_4%2C500_year_old_Umm_Al_Nar_Tomb.jpg/1280px-The_Mleiha_Archaeological_Centre%2C_built_around_a_4%2C500_year_old_Umm_Al_Nar_Tomb.jpg",
-    "Snoopy Island": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Snoopy_Island%2C_Al_Aqaa_-_Fujairah.jpg"
-};
-
-const placeholderImg = "https://via.placeholder.com/400x300?text=UAE+Location";
-
-const contentDiv = document.getElementById('content');
-const breadcrumbDiv = document.getElementById('breadcrumb');
+    // 2. If no Wikipedia image found, we don't cache the placeholder
+    return placeholderImg;
+}
 
 function showEmirates() {
-    breadcrumbDiv.innerHTML = '<button onclick="showEmirates()"></button>';
-    contentDiv.innerHTML = '';
+    breadcrumbDiv.innerHTML = '<button onclick="showEmirates()">UAE</button>';
+    contentDiv.innerHTML = "";
     for (const emirate in tripData) {
-        const btn = document.createElement('button');
-        btn.className = 'btn';
+        const btn = document.createElement("button");
+        btn.className = "btn";
         btn.innerText = emirate;
         btn.onclick = () => showAreas(emirate);
         contentDiv.appendChild(btn);
@@ -156,62 +272,71 @@ function showEmirates() {
 }
 
 function showAreas(emirate) {
-    breadcrumbDiv.innerHTML = `<button onclick="showEmirates()"></button>`;
-    const btn = document.createElement('button');
+    breadcrumbDiv.innerHTML = `<button onclick="showEmirates()">UAE</button>`;
+    const btn = document.createElement("button");
     btn.innerText = emirate;
     btn.onclick = () => showAreas(emirate);
     breadcrumbDiv.appendChild(btn);
 
-    contentDiv.innerHTML = '';
+    contentDiv.innerHTML = "";
     for (const area in tripData[emirate]) {
-        const btn = document.createElement('button');
-        btn.className = 'btn';
+        const btn = document.createElement("button");
+        btn.className = "btn";
         btn.innerText = area;
         btn.onclick = () => showLocations(emirate, area);
         contentDiv.appendChild(btn);
     }
 }
 
-function showLocations(emirate, area) {
+async function showLocations(emirate, area) {
     breadcrumbDiv.innerHTML = `<button onclick="showEmirates()">UAE</button>`;
-    const eBtn = document.createElement('button');
+    const eBtn = document.createElement("button");
     eBtn.innerText = emirate;
     eBtn.onclick = () => showAreas(emirate);
     breadcrumbDiv.appendChild(eBtn);
 
-    const aBtn = document.createElement('button');
+    const aBtn = document.createElement("button");
     aBtn.innerText = area;
     aBtn.onclick = () => showLocations(emirate, area);
     breadcrumbDiv.appendChild(aBtn);
 
-    contentDiv.innerHTML = '';
+    contentDiv.innerHTML = "";
     const areas = tripData[emirate][area];
+
     for (const category in areas) {
-        areas[category].forEach(location => {
-            const card = document.createElement('div');
-            card.className = 'location-card';
-            
-            const img = document.createElement('img');
-            img.src = images[location] || placeholderImg;
+        for (const location of areas[category]) {
+            const card = document.createElement("div");
+            card.className = "location-card";
+
+            const img = document.createElement("img");
+            img.src = placeholderImg; // Temporary placeholder while loading
             img.alt = location;
-            
-            const h3 = document.createElement('h3');
+
+            // Fetch automated image asynchronously
+            getAutomatedImage(location, emirate).then((url) => {
+                img.src = url;
+            });
+
+            const h3 = document.createElement("h3");
             h3.innerText = location;
-            
-            const p = document.createElement('p');
+
+            const p = document.createElement("p");
             p.innerText = category;
-            
+
             card.appendChild(img);
             card.appendChild(h3);
             card.appendChild(p);
-            
+
             card.onclick = () => {
                 const query = encodeURIComponent(`${location} ${emirate} UAE`);
-                window.open(`https://www.google.com/maps/search/?api=1&query=${query}`, '_blank');
+                window.open(
+                    `https://www.google.com/maps/search/?api=1&query=${query}`,
+                    "_blank",
+                );
             };
-            
+
             contentDiv.appendChild(card);
-        });
+        }
     }
 }
 
